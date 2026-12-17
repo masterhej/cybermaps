@@ -6,8 +6,8 @@ GitHub Actions remain disabled.
 
 ## Automated handoff
 
-Use the only plugin source checkout, `/home/user/Documents/CODE/cybermaps/`.
-The canonical website remains `/home/user/Documents/CODE/cybermaps-astro/`.
+Use this plugin source checkout.
+The canonical website lives in the sibling `cybermaps-astro` checkout.
 Never create a release-specific clone or worktree. Configure both website and
 Local Sites installation destinations in `.cybermaps-workspace.json` using the
 tracked example, then run `composer release` (stable by default; `--stable` is a compatibility alias).
@@ -18,7 +18,7 @@ running any website command. It never stashes, resets or commits existing work.
 After checking committed, pushed plugin source, it runs:
 
 ```sh
-npm run docs:sync -- /home/user/Documents/CODE/cybermaps --commit FULL_COMMIT_SHA --channel stable
+npm run docs:sync -- <repo-root> --commit FULL_COMMIT_SHA --channel stable
 ```
 
 The importer reads an immutable Git archive under the plugin's

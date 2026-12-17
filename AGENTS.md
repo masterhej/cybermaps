@@ -38,7 +38,7 @@ endpoints for WordPress, with a static-file delivery engine.
 9. **Do not lower the WordPress 7.1 baseline because an older smoke test
    passes.** Core's native Abilities API contract requires 7.1. Compatibility
    backports need an explicit product decision, not an inferred support change.
-10. **Use one plugin source checkout:** `/home/user/Documents/CODE/cybermaps/`.
+10. **Use one plugin source checkout** (this repository root).
     Never create automatic clones or worktrees. Keep generated packages and
     reports in `docs/generated/releases/<version>/`, disposable files in
     `docs/generated/tmp/`, and repair/install rollback evidence in

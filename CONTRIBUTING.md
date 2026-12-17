@@ -28,8 +28,8 @@ The test suite supplies its own WordPress stubs. Changes that depend on a real
 WordPress lifecycle changes should be checked on both the minimum supported
 WordPress 7.1/PHP 8.2 runtime and the recommended PHP 8.3+ runtime.
 
-The maintainer's only plugin source checkout is
-`/home/user/Documents/CODE/cybermaps/`. Do not create automatic clones or
+The maintainer's only plugin source checkout is this repository root.
+Do not create automatic clones or
 worktrees. The Local Sites plugin directory is an installation only: use
 `composer dev:install`; never edit that installed copy. Put temporary work in
 `docs/generated/tmp/`, release output in `docs/generated/releases/<version>/`,

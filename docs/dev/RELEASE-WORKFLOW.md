@@ -1,6 +1,6 @@
 # Local release workflow
 
-Work in `/home/user/Documents/CODE/cybermaps/`, the only plugin source checkout.
+Work directly in this plugin source checkout.
 The Local Sites directory is an installation, never a source editing location.
 Do not create automatic clones or worktrees. No checkout hooks or GitHub Actions
 are used. Long release/install commands disable Composer's five-minute process
